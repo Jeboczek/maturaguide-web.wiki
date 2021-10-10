@@ -10,7 +10,8 @@ API zwraca następujące kody błędów:
 * [400 Bad Request](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400) - dla niespełnienia wymogów składniowych (np. nie ma wymaganego parametru).
 
 ## Metody API dostępne w usłudze.
-### get_subjects() -> List[Subject]
+### get_subjects
+_GET get_subjects() -> List[Subject]_
 > Metoda get_subjects pozwala programiście uzyskać listę wszystkich przedmiotów maturalnych dostępnych w usłudze. Metoda nie potrzebuje ta żadnego parametru.
 
 **Przykład wywołania**
@@ -34,7 +35,8 @@ API zwraca następujące kody błędów:
 ]
 `
 
-### get_categories() -> List[Categories]
+### get_categories
+_GET get_categories(subject_id : int) -> List[Categories]_
 > Metoda get_categories pozwala programiście uzyskać listę kategorii, które są połączone z danym przedmiotem. Metoda potrzebuje jednego parametru, który będzie wskazywał na dany przedmiot a jest nim subject_id.
 
 **Przykład wywołania**
@@ -49,5 +51,4 @@ API zwraca następujące kody błędów:
   { "id": 2, "name": "Dobieranie", "total_questions": 0 },
   { "id": 3, "name": "Dopasowywanie nagłówków", "total_questions": 0}
 ]
-
 `
